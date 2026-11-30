@@ -1,0 +1,7 @@
+[project]
+name = "learning-python"
+version = "0.1.0"
+description = "Tasks Solving Python Roadmap 2026"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
