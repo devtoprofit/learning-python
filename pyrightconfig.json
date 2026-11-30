@@ -1,0 +1,10 @@
+{
+  "typeCheckingMode": "strict",
+  "pythonVersion": "3.14",
+  "executionEnvironments": [
+    {
+      "root": "week-01/hello-py",
+      "extraPaths": ["week-01/hello-py/src"]
+    }
+  ]
+}
