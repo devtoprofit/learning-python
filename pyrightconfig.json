@@ -5,6 +5,10 @@
     {
       "root": "week-01/hello-py",
       "extraPaths": ["week-01/hello-py/src"]
+    },
+    {
+      "root": "week-01/calc-py",
+      "extraPaths": ["week-01/calc-py/src"]
     }
   ]
 }
