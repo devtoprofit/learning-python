@@ -10,4 +10,5 @@ dependencies = []
 members = [
     "week-01/hello-py",
     "week-01/calc-py",
+    "week-01/csv2json-py",
 ]

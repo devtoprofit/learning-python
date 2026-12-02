@@ -2,7 +2,7 @@
 <module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
   <component name="NewModuleRootManager">
     <content url="file://$MODULE_DIR$/week-01/calc-py">
-      <sourceFolder url="file://$MODULE_DIR$/week-01/calc-py/src" />
+      <sourceFolder url="file://$MODULE_DIR$/week-01/calc-py/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/week-01/calc-py/.venv" />
     </content>
     <orderEntry type="jdk" jdkName="~/PycharmProjects/learning-python/.venv" jdkType="Python SDK" />
