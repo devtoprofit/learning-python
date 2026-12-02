@@ -1,0 +1,13 @@
+[project]
+name = "analyze-py"
+version = "0.1.0"
+description = "Text analyzer"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+    "ruff>=0.17.6",
+]
