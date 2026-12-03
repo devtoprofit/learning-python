@@ -12,4 +12,5 @@ members = [
     "week-01/calc-py",
     "week-01/csv2json-py",
     "week-01/analyze-py",
+    "week-01/research-py",
 ]
