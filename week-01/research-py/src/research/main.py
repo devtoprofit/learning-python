@@ -1,4 +1,5 @@
 import re
+from calendar import isleap
 
 import pyperclip
 
@@ -46,6 +47,40 @@ def search_email(text: str) -> list[str]:
         matches.append(groups[0])
 
     return matches
+
+
+def search_date(text:str) -> list[str]:
+    """Search date in text"""
+
+    regex = re.compile(r"""
+        ([0-3]?[0-9])               # day
+        /                           # separator
+        (0?[1-9]|1[0-2])            # month
+        /                           # separator
+        ([1-2][0-9]{3})             # year
+        """, re.VERBOSE)
+
+    matches = regex.findall(text)
+    result: list[str] = []
+
+    for found_date in matches:
+        day, month, year = map(int, found_date)
+
+        match month:
+            case 2:         # 28 or 29 days in a month
+                max_day = 29 if isleap(year) else 28
+            case 4|6|9|11:  # 30 days in a month
+                max_day = 30
+            case _:         # 31 days in a month
+                max_day = 31
+
+        if day > max_day:
+            continue
+
+        result_date = f"{day:02d}/{month:02d}/{year}"
+        result.append(result_date)
+
+    return result
 
 
 def search_from_clipboard() -> None:
