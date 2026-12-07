@@ -99,5 +99,23 @@ def search_from_clipboard() -> None:
         print("No phone numbers or email addresses were found.")
 
 
+def is_strong_password(password: str) -> bool:
+    """Check if password is strong password"""
+
+    uppercase = re.search(r"(?>.*?)[A-Z]", password)
+    lowercase = re.search(r"(?>.*?)[a-z]", password)
+    numbers = re.search(r"(?>.*?)[0-9]", password)
+    min_length = re.search(r"[a-zA-Z0-9]{8}", password)
+
+    password_is_strong = all([
+        uppercase,
+        lowercase,
+        numbers,
+        min_length,
+    ])
+
+    return password_is_strong
+
+
 if __name__ == "__main__":
     search_from_clipboard()
