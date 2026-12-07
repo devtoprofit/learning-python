@@ -49,7 +49,7 @@ def search_email(text: str) -> list[str]:
     return matches
 
 
-def search_date(text:str) -> list[str]:
+def search_date(text: str) -> list[str]:
     """Search date in text"""
 
     regex = re.compile(r"""
