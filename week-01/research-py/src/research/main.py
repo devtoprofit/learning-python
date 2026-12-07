@@ -117,5 +117,12 @@ def is_strong_password(password: str) -> bool:
     return password_is_strong
 
 
+def restrip(text: str, chars: str | None = None) -> str:
+    pattern = r"\s" if chars is None else chars
+    new_text = re.sub(f"^{pattern}*", "", text)
+    new_text = re.sub(f"{pattern}*$", "", new_text)
+
+    return new_text
+
 if __name__ == "__main__":
     search_from_clipboard()
